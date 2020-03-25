@@ -6,7 +6,7 @@ In any page of the documentation site, you'll find a link (on the right sidebar)
 
 ![sidebar-right-documentation](img/sidebar-right-documentation.png)
 
-_You can also browse directly through the repository until you find the file you'd like to edit_
+_You can also browse directly through [this repository](https://github.com/frontity/gitbook-docs/) until you find the file you'd like to edit_
 
 ### 2. Open the document in the online file editor
 
