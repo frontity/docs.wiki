@@ -2,11 +2,11 @@ Editing a documentation file in our `gitbook-docs` repository is like [editing a
 
 ### 1. Find the file you want to edit 
 
-In any page of the documentation site, you'll find a link (on the right sidebar) that will take you directly to the corresponding page in the repository
+In any page of the documentation site, you'll find a link (on the right sidebar) that will take you directly to the corresponding file in the repository
 
 ![sidebar-right-documentation](img/sidebar-right-documentation.png)
 
-_You can also browse directly through the repository until you find the page you'd like to edit_
+_You can also browse directly through the repository until you find the file you'd like to edit_
 
 ### 2. Open the document in the online file editor
 
@@ -20,20 +20,38 @@ On the Edit file tab, make any changes you need to the file.
 
 ![github-edit-tab](img/github-edit-tab.png)
 
+> You can preview your changes by clicking "Preview changes". Take into account that the final style will be given by gitbook but it will use the content and markup set in the file
 
-New content in file
-Above the new content, click Preview changes.
 
-File preview button
-At the bottom of the page, type a short, meaningful commit message that describes the change you made to the file. You can attribute the commit to more than one author in the commit message. For more information, see "Creating a commit with multiple co-authors."
+### 4. Propose File Change
 
-Commit message for your change
-Below the commit message fields, click the email address drop-down menu and choose a Git author email address. Only verified email addresses appear in this drop-down menu. If you enabled email address privacy, then <username>@users.noreply.github.com is the default commit author email address. For more information, see "Setting your commit email address."
+At the bottom of the page, type a short, meaningful commit message that describes the change you made to the file (For example → `Improved expression`)
 
-Choose commit email addresses
-Below the commit message fields, decide whether to add your commit to the current branch or to a new branch. If your current branch is master, you should choose to create a new branch for your commit and then create a pull request. For more information, see "Creating a new pull request."
+![propose-file-change](img/propose-file-change.png)
 
-Commit branch options
-Click Propose file change.
 
-Propose file change button
+Below the commit message fields, click the email address drop-down menu and choose a Git author email address. 
+
+Below the commit message fields select the option **`Create a new branch for this commit and start a pull request`**.  This option will create a new branch so then you can create a pull request from there.
+
+> When selecting `Create a new branch for this commit and start a pull request` you can see a default name for the branch is available. You can let that one to simplify things. But you can also type another name that you think is more meaningful
+
+Click **"Propose file change"**.
+
+### 5. Create Pull Request
+
+Once you click the *"Propose file change"* you'll be redirected to the "Open a pull request" page
+
+![create-pull-request](img/create-pull-request.png)
+
+Here you can change the title of the pull request (`Improved expression` in our example) and add any comments regarding your changes, but most of the times it will be enough to directly click the vutton
+
+Click **"Create pull request"**.
+
+----
+
+🎉 Boom! Pull requested created. Now the ball is in our court
+
+We will either accept your changes and merge them w/ the final version or we will start a conversation about them on the Pull Request
+
+
