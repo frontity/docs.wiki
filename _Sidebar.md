@@ -1,3 +1,3 @@
-[**How to Contribute to Official Documentation**](How-to-Contribute-to-Official-Documentation.md)
-  - Edit on Github
+[**How to Contribute to Official Documentation**](How-to-Contribute-to-Official-Documentation)
+  - [Edit on Github](Edit-on-Github)
   - Local Edit, Push and PR
