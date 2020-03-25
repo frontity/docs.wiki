@@ -34,7 +34,7 @@ Below the commit message fields, click the email address drop-down menu and choo
 
 Below the commit message fields select the option **`Create a new branch for this commit and start a pull request`**.  This option will create a new branch so then you can create a pull request from there.
 
-> When selecting `Create a new branch for this commit and start a pull request` you can see a default name for the branch is available. You can let that one to simplify things. But you can also type another name that you think is more meaningful
+> When selecting `Create a new branch for this commit and start a pull request` you can see a default name for the branch is available. You can let that one to simplify things. But you can also type another name for the branch  that you think is more meaningful
 
 Click **"Propose file change"**.
 

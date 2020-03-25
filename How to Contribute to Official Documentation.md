@@ -22,13 +22,17 @@ There are 2 different workflows you can use to suggest changes:
 
 > We recommend to try out the `Edit on Github` workflow, because it's a quick way to make changes, but use `Local Edit & Push` in the long run for larger changes.
 
-#### 1. **`Edit on Github`** workflow 
+#### 1. **[`Edit on Github`](Edit-on-Github.md)** workflow 
 
 You can edit documentation directly online in your browser.
 This workflow can be used for minor changes.
 For extensive changes, it is recommended to use `Local Edit & Push`.
 
-#### 2. **`Local Edit & Push`** workflow
+Learn more about this workflow [here](Edit-on-Github.md)
+
+#### 2. **`[Local Edit & Push](Local-Edit-Push.md)`** workflow
 
 If you are familiar with Git, you can use this workflow. In fact, it is recommended.
 If you already contributed to other projects on GitHub via pull requests, you should already be familiar with this workflow.
+
+Learn more about this workflow [here](Local-Edit-Push.md)
