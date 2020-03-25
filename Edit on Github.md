@@ -40,18 +40,18 @@ Click **"Propose file change"**.
 
 ### 5. Create Pull Request
 
-Once you click the *"Propose file change"* you'll be redirected to the "Open a pull request" page
+Once you click the *"Propose file change"* you'll be redirected to the *"Open a pull request*" page
 
 ![create-pull-request](img/create-pull-request.png)
 
-Here you can change the title of the pull request (`Improved expression` in our example) and add any comments regarding your changes, but most of the times it will be enough to directly click the vutton
+Here you can change the title of the pull request (`Improved expression` in our example) and add any comments regarding your changes, but most of the times it will be enough to directly click the "Create pull request" button
 
-Click **"Create pull request"**.
+So... click **"Create pull request"**.
 
 ----
 
 🎉 Boom! Pull requested created. Now the ball is in our court
 
-We will either accept your changes and merge them w/ the final version or we will start a conversation about them on the Pull Request
+We will either accept your changes and merge them w/ the final version or will start a conversation about them on the Pull Request
 
 
