@@ -10,13 +10,13 @@ There are 2 different workflows which you can use to suggest changes (through a 
 
 > We recommend to try out the `Edit on Github` workflow, because it is a way to quickly make changes, but use `Local Edit, Push and PR` in the long run for larger changes.
 
-#### 1. **`Edit on Github`** workflow
+#### 1. **`Edit on Github`** workflow 
 
 You can edit documentation directly online in your browser.
 This workflow can be used for minor changes.
 For extensive changes, it is recommended to use "Local Edit, Push and PR".
 
-#### 2. **`Local Edit, Push and PR`** workflow
+#### 2. **`Local Edit, Push and PR`** workflow >>
 
 If you are familiar with Git, you can use this workflow. In fact, it is recommended.
 If you already contributed to other projects on GitHub via pull requests, you should already be familiar with this workflow.
