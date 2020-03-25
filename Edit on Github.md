@@ -1,6 +1,6 @@
 Editing a documentation file in our `gitbook-docs` repository is like [editing any other file directly on Github](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
 
-#### 1. Find the file you want to edit 
+### 1. Find the file you want to edit 
 
 In any page of the documentation site, you'll find a link (on the right sidebar) that will take you directly to the corresponding page in the repository
 
@@ -8,15 +8,18 @@ In any page of the documentation site, you'll find a link (on the right sidebar)
 
 _You can also browse directly through the repository until you find the page you'd like to edit_
 
-#### 2. Open the document in the online file editor
+### 2. Open the document in the online file editor
 
 In the upper right corner of the file view, click the button with the pencil icon, to open the file editor.
 
 ![github-edit-button](img/github-edit-button.png)
 
-#### 3. Do your changes on the Edit file tab
+### 3. Do your changes on the "Edit file" tab
 
 On the Edit file tab, make any changes you need to the file.
+
+![github-edit-tab](img/github-edit-tab.png)
+
 
 New content in file
 Above the new content, click Preview changes.

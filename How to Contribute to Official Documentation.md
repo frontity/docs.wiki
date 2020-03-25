@@ -8,11 +8,23 @@ We use [gitbook](https://www.gitbook.com/) to generate the [documentation site](
 
 ![github-gitbook-connection](img/github-gitbook-connection.png)
 
+The documents in the `gitbook-docs` repository use the [**Markdown’s syntax**](https://docs.gitbook.com/editing-content/markdown) to add format and structure to the texts
+
+> &nbsp;
+> Want to know more about Markdown? Have a look at:
+> - https://commonmark.org/help/
+> - https://daringfireball.net/projects/markdown/syntax
+> - https://markdown-guide.readthedocs.io/en/latest/basics.html
+> &nbsp;
+
+
 This `gitbook-docs` repository is the source of truth for Frontity's documentation, so any suggested changes are managed through Pull Requests (to its `master` branch)
 
 There are 2 different workflows you can use to suggest changes:
 
+> &nbsp;
 > We recommend to try out the `Edit on Github` workflow, because it's a quick way to make changes, but use `Local Edit & Push` in the long run for larger changes.
+> &nbsp;
 
 #### 1. **`Edit on Github`** workflow 
 
