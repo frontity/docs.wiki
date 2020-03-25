@@ -30,7 +30,7 @@ For extensive changes, it is recommended to use `Local Edit & Push`.
 
 Learn more about this workflow [here](Edit-on-Github)
 
-#### 2. **`[Local Edit & Push](Local-Edit-Push)`** workflow
+#### 2. **[`Local Edit & Push`](Local-Edit-Push)** workflow
 
 If you are familiar with Git, you can use this workflow. In fact, it is recommended.
 If you already contributed to other projects on GitHub via pull requests, you should already be familiar with this workflow.
