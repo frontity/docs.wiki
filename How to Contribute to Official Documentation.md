@@ -4,7 +4,7 @@ Your changes will not be visible right away, the **Developers Relations Team** w
 
 If you're stuck at any point, don't hesitate to use our [Community Forum](https://community.frontity.org/c/docs-and-tutorials)  to ask for help or make your suggestions.
 
-The `gitbook_docs` repository is the source of truth for Frontity's documentation, so any change suggested to its content is managed through Pull Requests
+This `gitbook-docs` repository is the source of truth for Frontity's documentation, so any change suggested to its content is managed through Pull Requests
 
 There are 2 different workflows which you can use to suggest changes (through a Pull Request):
 
