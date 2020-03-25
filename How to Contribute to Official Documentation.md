@@ -1,5 +1,3 @@
-# How to Contribute to Official Documentation
-
 The community is welcome to suggest changes to the official documentation on https://docs.frontity.org/. Any help is appreciated!
 
 Your changes will not be visible right away, the **Developers Relations Team** will review them and then merge them if the suggested changes are approved. So, don't worry about breaking something!
