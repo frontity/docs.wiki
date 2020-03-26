@@ -1,6 +1,6 @@
 The community is welcome to suggest changes to Frontity's official documentation on https://docs.frontity.org/. Any help is appreciated!
 
-Your changes will not be visible right away, the **Developers Relations Team** will review them and then merge them if the suggested changes are approved. So, don't worry about breaking something!
+Your changes will not be visible right away, the **Frontty Team** will review them and then merge them if the suggested changes are approved. So, don't worry about breaking something!
 
 If you're stuck at any point, don't hesitate to use our [Community Forum](https://community.frontity.org/c/docs-and-tutorials)  to ask for help or make your suggestions.
 
