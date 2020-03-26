@@ -16,7 +16,7 @@ The documents in the `gitbook-docs` repository use [**Markdown syntax**](https:/
 > - https://markdown-guide.readthedocs.io/en/latest/basics.html
 
 
-This `gitbook-docs` repository is the source of truth for Frontity's documentation, so any suggested changes are managed through Pull Requests (to its `master` branch)
+This `gitbook-docs` repository is the source of truth for Frontity's documentation, so any suggested changes are managed through Pull Requests (to its `master` branch).
 
 There are 2 different workflows you can use to suggest changes:
 
