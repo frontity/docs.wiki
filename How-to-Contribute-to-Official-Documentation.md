@@ -28,11 +28,11 @@ You can edit documentation directly online in your browser.
 This workflow can be used for minor changes.
 For extensive changes, we recommended that you use `Local Edit & Push`.
 
-Learn more about this workflow [here](Edit-on-Github)
+Learn more about this workflow [here](Edit-on-Github).
 
 #### 2. **[`Local Edit & Push`](Local-Edit-Push)** workflow
 
-If you are familiar with Git, you can use the local edit and push workflow. This, in fact, is the preferred method for all but very minor changes.
+If you are familiar with Git, you can use the `Local Edit & Push` workflow. This, in fact, is the preferred method for all but very minor changes.
 If you've previously contributed to other projects on GitHub via pull requests, you should already be familiar with this workflow.
 
-Learn more about this workflow [here](Local-Edit-Push)
+Learn more about this workflow [here](Local-Edit-Push).
