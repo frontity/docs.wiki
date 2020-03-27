@@ -25,33 +25,40 @@ On the Edit file tab, make any changes you want to make to the file.
 
 ### 4. Propose File Change
 
-At the bottom of the page, type a short, meaningful commit message that describes the change, or changes, that you made to the file (For example → `Improved expression`).
+At the bottom of the page, type a short, meaningful commit message that describes the change, or changes, that you made to the file (For example → `Removed unnecesary characters`).
 
 ![propose-file-change](img/propose-file-change.png)
 
 
-Below the commit message fields, click the email address drop-down menu and choose a Git author email address. 
-
-Below the commit message fields select the option **`Create a new branch for this commit and start a pull request`**.  This option will create a new branch, you can then create a pull request from there.
-
-> When selecting `Create a new branch for this commit and start a pull request` you can see a default name for the branch is available. You can leave that as it is in order to simplify things, or you can type another name for the branch that you think is more meaningful.
-
 Click **"Propose file change"**.
+
+> You'll also see a message like this...
+> `You’re editing a file in a project you don’t have write access to. We've create a fork of this project for you to commit your proposed changes to...`
+> Don't worry too much about this message. It's just informing you about all the things that are being done automatically in the background so you can create a Pull Request to suggest your changes.
+
 
 ### 5. Create Pull Request
 
-Once you click the *"Propose file change"* you'll be redirected to the *"Open a pull request*" page.
+Once you click the *"Propose file change"* you'll be redirected to the *"Comparing changes*" page. You can see there the detail of the changes you've done compared to the original document
 
 ![create-pull-request](img/create-pull-request.png)
 
-Here you can change the title of the pull request (`Improved expression` in our example) and add any comments regarding your changes, but usually you can just click the "Create pull request" button.
+Click the button **"Create pull request"** that appears besides the text _Discuss and review the changes in this comparison with others_
 
-So... click **"Create pull request"**.
+You'll get this other view
+
+![create-pull-request-detail](img/create-pull-request-detail.png)
+
+Where you can change the title of the pull request (`Removed unnecesary characters` in our example) and add any comments regarding your changes, but usually you can just click the _Create pull request_ button.
+
+So... click on **"Create pull request"**
 
 ----
 
 🎉 Boom! Pull requested created. Now the ball is in our court.
 
-We will either accept your changes and merge them with the final version or, if we want to discuss the changes, we will start a conversation about your changes on the Pull Request.
+![pull-request](img/pull-request.png)
+
+We will either accept your changes and merge them with the final version or, if we want to discuss the changes, will start a conversation about them on the Pull Request.
 
 

@@ -18,19 +18,19 @@ The documents in the `gitbook-docs` repository use [**Markdown syntax**](https:/
 
 This `gitbook-docs` repository is the source of truth for Frontity's documentation, so any suggested changes are managed through Pull Requests (to its `master` branch).
 
-There are 2 different workflows you can use to suggest changes:
+There are several workflows you can use to suggest changes. Here you have the most important ones order by difficulty:
 
-> For minor changes, or if you're new to GitHub, we suggest that you use the `Edit on Github` workflow, because it's a quick and easy way to make changes. If you have knowledge of Git and/or your proposed changes are more extensive then we recommend that you use `Local Edit & Push`.
+> For minor changes, or if you're new to GitHub, we suggest that you use the `Edit on Github` workflow, because it's a quick and easy way to make changes. If you have knowledge of Git and/or your proposed changes are more extensive then we recommend that you use `Fork, Local Edit & Push`.
 
-#### 1. **[`Edit on Github`](Edit-on-Github)** workflow 
+#### 1. **[`Edit on Github`](Edit-on-Github)**  📝
 
-You can edit documentation directly online in your browser.
-This workflow can be used for minor changes.
-For extensive changes, we recommended that you use `Local Edit & Push`.
-
+This workflow is recommended for changes in just one file and for those who doesn't have experience with git or github
+With this workflow you can edit documentation directly online in your browser.
 Learn more about this workflow [here](Edit-on-Github).
 
-#### 2. **[`Local Edit & Push`](Local-Edit-Push)** workflow
+#### 2. **[`Fork & Edit on Github`](Edit-on-Github)** 📝📝
+
+#### 3. **[`Fork, Local Edit & Push`](Local-Edit-Push)**  📝📝📝
 
 If you are familiar with Git, you can use the `Local Edit & Push` workflow. This, in fact, is the preferred method for all but very minor changes.
 If you've previously contributed to other projects on GitHub via pull requests, you should already be familiar with this workflow.
