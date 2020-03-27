@@ -18,7 +18,7 @@ The documents in the `gitbook-docs` repository use [**Markdown syntax**](https:/
 
 This `gitbook-docs` repository is the source of truth for Frontity's documentation, so any suggested changes are managed through Pull Requests (to its `master` branch).
 
-There are several workflows you can use to suggest changes. Here you have the most important ones order by difficulty:
+There are several workflows you can use to suggest changes. Here you have the most important ones ordered by difficulty:
 
 > For minor changes, or if you're new to GitHub, we suggest that you use the `Edit on Github` workflow, because it's a quick and easy way to make changes. If you have knowledge of Git and/or your proposed changes are more extensive then we recommend that you use `Fork, Local Edit & Push`.
 
@@ -29,6 +29,11 @@ With this workflow you can edit documentation directly online in your browser.
 Learn more about this workflow [here](Edit-on-Github).
 
 #### 2. **[`Fork & Edit on Github`](Edit-on-Github)** 📝📝
+
+This workflow is recommended for changes in several files and for those who have some experience with git or github
+With this workflow you can also edit documentation directly online in your browser.
+Learn more about this workflow [here](Edit-on-Github).
+
 
 #### 3. **[`Fork, Local Edit & Push`](Local-Edit-Push)**  📝📝📝
 

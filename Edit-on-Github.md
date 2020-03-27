@@ -39,7 +39,7 @@ Click **"Propose file change"**.
 
 ## 5. Create Pull Request
 
-Once you click the *"Propose file change"* you'll be redirected to the *"Comparing changes*" page. You can see there the detail of the changes you've done compared to the original document
+Once you click the *"Propose file change"* you'll be redirected to the *"Comparing changes*" page. You can see here the detail of the changes you've done compared to the original document
 
 ![create-pull-request](img/create-pull-request-1.png)
 
@@ -49,7 +49,7 @@ You'll get this other view
 
 ![create-pull-request-detail](img/create-pull-request-detail.png)
 
-Where you can change the title of the pull request (`Removed unnecesary characters` in our example) and add any comments regarding your changes, but usually you can just click the _Create pull request_ button.
+Here you can change the title of the pull request (`Removed unnecesary characters` in our example) and add any comments regarding your changes, but usually you can just click the _Create pull request_ button.
 
 So... click on **"Create pull request"**
 
