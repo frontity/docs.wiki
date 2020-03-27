@@ -1,6 +1,6 @@
 Editing a documentation file in our `gitbook-docs` repository is like [editing any other file directly on Github](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository).
 
-### 1. Find the file you want to edit 
+## 1. Find the file you want to edit 
 
 In any page of the documentation site, you'll find a link (on the right sidebar) that will take you directly to the corresponding file in the repository.
 
@@ -8,13 +8,13 @@ In any page of the documentation site, you'll find a link (on the right sidebar)
 
 _You can also browse directly through [this repository](https://github.com/frontity/gitbook-docs/) until you find the file you'd like to edit_.
 
-### 2. Open the document in the online file editor
+## 2. Open the document in the online file editor
 
 In the upper right corner of the file view, click the button with the pencil icon, to open the file editor.
 
 ![github-edit-button](img/github-edit-button.png)
 
-### 3. Make your changes in the "Edit file" tab
+## 3. Make your changes in the "Edit file" tab
 
 On the Edit file tab, make any changes you want to make to the file.
 
@@ -23,7 +23,7 @@ On the Edit file tab, make any changes you want to make to the file.
 > You can preview your changes by clicking "Preview changes". Take into account that the final style will be given by gitbook but it will use the content and markup set in the file.
 
 
-### 4. Propose File Change
+## 4. Propose File Change
 
 At the bottom of the page, type a short, meaningful commit message that describes the change, or changes, that you made to the file (For example → `Removed unnecesary characters`).
 
@@ -37,7 +37,7 @@ Click **"Propose file change"**.
 > Don't worry too much about this message. It's just informing you about all the things that are being done automatically in the background so you can create a Pull Request to suggest your changes.
 
 
-### 5. Create Pull Request
+## 5. Create Pull Request
 
 Once you click the *"Propose file change"* you'll be redirected to the *"Comparing changes*" page. You can see there the detail of the changes you've done compared to the original document
 
