@@ -18,7 +18,7 @@ In the upper right corner of the file view, click the button with the pencil ico
 
 On the Edit file tab, make any changes you want to make to the file.
 
-![github-edit-tab](img/github-edit-tab.png)
+![github-edit-tab](img/github-edit-tab-1.png)
 
 > You can preview your changes by clicking "Preview changes". Take into account that the final style will be given by gitbook but it will use the content and markup set in the file.
 
@@ -27,7 +27,7 @@ On the Edit file tab, make any changes you want to make to the file.
 
 At the bottom of the page, type a short, meaningful commit message that describes the change, or changes, that you made to the file (For example → `Removed unnecesary characters`).
 
-![propose-file-change](img/propose-file-change.png)
+![propose-file-change](img/propose-file-change-1.png)
 
 
 Click **"Propose file change"**.
@@ -41,7 +41,7 @@ Click **"Propose file change"**.
 
 Once you click the *"Propose file change"* you'll be redirected to the *"Comparing changes*" page. You can see there the detail of the changes you've done compared to the original document
 
-![create-pull-request](img/create-pull-request.png)
+![create-pull-request](img/create-pull-request-1.png)
 
 Click the button **"Create pull request"** that appears besides the text _Discuss and review the changes in this comparison with others_
 
