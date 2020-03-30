@@ -27,7 +27,7 @@ On the Edit file tab, make any changes you want to make to the file.
 
 At the bottom of the page, type a short, meaningful commit message that describes the change, or changes, that you made to the file (For example → `Removed unnecesary characters`).
 
-![propose-file-change](img/propose-file-change-1.png)
+![propose-file-change](img/propose-file-change-2.png)
 
 
 Click **"Propose file change"**.
