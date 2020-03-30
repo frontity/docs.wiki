@@ -47,3 +47,8 @@ Learn more about this workflow [here](Fork-&-Local-Edit-&-Push).
 
 > For minor changes, or if you're new to GitHub, we suggest that you use the `Edit on Github` workflow, because it's a quick and easy way to make changes. 
 > If you have knowledge of Git and/or your proposed changes are more extensive then we recommend that you use `Fork, Local Edit & Push`.
+
+## References 
+
+- [📑 "Opening a pull request" | opensource.guide ](https://opensource.guide/how-to-contribute/#opening-a-pull-request)
+- [📺 How to Contribute to an Open Source Project on GitHub | egghead.io ](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github)
