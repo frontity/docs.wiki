@@ -63,9 +63,9 @@ Here you can set the title of the pull request (`unnecesary characters removed` 
 
 Once you've done this... click on **"Create pull request"**
 
-----
+## 🎉 Pull Request created
 
-🎉 Boom! Pull requested created. Now the ball is in our court.
+Boom! Pull requested created. Now the ball is in our court.
 
 ![pull-request](img/fork-edit-github/pull-request-created.png)
 
