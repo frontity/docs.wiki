@@ -1,4 +1,6 @@
-With this workflow you can create like a copy (called a `fork`) of the [`gitbook-docs`](https://github.com/frontity/gitbook-docs/) under your profile. This `fork` under your profile is connected to the official repo so all the changes you do this fork can be used to create a Pull Request to the official repo
+With this workflow you can create *a copy* (called a `fork`) of the [`gitbook-docs`](https://github.com/frontity/gitbook-docs/) under your profile which you can use **to suggest changes in all the files you want**. 
+
+This `fork` is connected to the official repo so all the changes you do in this fork can be used to create a Pull Request to the official repo
 
 ## 1. Create a `fork`
 
@@ -11,56 +13,66 @@ After the fork process is completed you'll see the fork under your github profil
 ![fork](img/fork-edit-github/fork.png)
 
 
-## 2. Open the document in the online file editor
+## 2. Open and edit the documents in the online file editor
 
-In the upper right corner of the file view, click the button with the pencil icon, to open the file editor.
+Browse to any file in your `fork` and open it in the online file editor by clicking the button with the pencil icon.
 
-![github-edit-button](img/github-edit-button.png)
-
-## 3. Make your changes in the "Edit file" tab
+![github-edit-button](img/edit-github/github-edit-button.png)
 
 On the Edit file tab, make any changes you want to make to the file.
 
-![github-edit-tab](img/github-edit-tab-1.png)
+![github-edit-tab](img/edit-github/github-edit-tab-1.png)
 
-> You can preview your changes by clicking "Preview changes". Take into account that the final style will be given by gitbook but it will use the content and markup set in the file.
+## 4. Commit your changes
+
+For changes in every file you have to commit your changes. Every commit should have a message describing your changes (`Removed unnecesary asterisks` in our example). 
+
+In order to simplifying things you can use the `master` branch of your _fork_ to commit your changes (but you could use another *branch*)
+
+![commit-changes](img/fork-edit-github/commit-changes.png)
 
 
-## 4. Propose File Change
+Click **"Commit changes"**.
 
-At the bottom of the page, type a short, meaningful commit message that describes the change, or changes, that you made to the file (For example → `Removed unnecesary characters`).
+> You can repeat this operations for any other file in the documentation. Remember to _commit_ your changes to the same branch (`master` in our example).
 
-![propose-file-change](img/propose-file-change-1.png)
-
-
-Click **"Propose file change"**.
-
-> You'll also see a message like this...
-> `You’re editing a file in a project you don’t have write access to. We've create a fork of this project for you to commit your proposed changes to...`
-> Don't worry too much about this message. It's just informing you about all the things that are being done automatically in the background so you can create a Pull Request to suggest your changes.
+> Once you're finished editing files (with your suggestions) you can create a Pull Request with all these changes in different files
 
 
 ## 5. Create Pull Request
 
-Once you click the *"Propose file change"* you'll be redirected to the *"Comparing changes*" page. You can see here the detail of the changes you've done compared to the original document
+Once you've finished editing files in your `master` branch (of your _fork_, your copy, of the official documentation) you can propose all these changes by creating a Pull Request from this `master` branch
 
-![create-pull-request](img/create-pull-request-1.png)
+To do that, go to the main page of your _fork_ repo and click `New pull request` in the button besides the `Branch: master` select
+
+![create-pull-request](img/fork-edit-github/create-pull-request.png)
+
+This will take you to the *"Compare changes"* page where you can see all the changes that will be included in your Pull Request (to the official documentation repo)
+
+![compare-changes](img/fork-edit-github/compare-changes.png)
+
+> Notice how here, you're comparing the changes in the `master` branch of your _fork_ (`head repository: pixelovers-blog/gitbook-docs` in our example) against to the current status of `master` branch of the official repo (`base repository: frontity/gitbook-docs`).
 
 Click the button **"Create pull request"** that appears besides the text _Discuss and review the changes in this comparison with others_
 
 You'll get this other view
 
-![create-pull-request-detail](img/create-pull-request-detail.png)
+![create-pull-request-detail](img/edit-github/create-pull-request-detail.png)
 
-Here you can change the title of the pull request (`Removed unnecesary characters` in our example) and add any comments regarding your changes, but usually you can just click the _Create pull request_ button.
+Here you can set the title of the pull request (`unnecesary characters removed` in our example) and add any comments regarding your changes.
 
-So... click on **"Create pull request"**
+Once you've done this... click on **"Create pull request"**
 
 ----
 
 🎉 Boom! Pull requested created. Now the ball is in our court.
 
-![pull-request](img/pull-request.png)
+![pull-request](img/fork-edit-github/pull-request-created.png)
+
+Your changes has been added to the [list of opened pull requests](https://github.com/frontity/gitbook-docs/pulls) that will be reviewed by the Frontity team
+
+![list-pull-request](img/fork-edit-github/list-pull-request.png)
+
 
 We will either accept your changes and merge them with the final version or, if we want to discuss the changes, will start a conversation about them on the Pull Request.
 
