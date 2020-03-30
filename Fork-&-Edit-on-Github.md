@@ -1,12 +1,15 @@
-With this workflow you can Editing a documentation file in our `gitbook-docs` repository is like [editing any other file directly on Github](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository).
+With this workflow you can create like a copy (called a `fork`) of the [`gitbook-docs`](https://github.com/frontity/gitbook-docs/) under your profile. This `fork` under your profile is connected to the official repo so all the changes you do this fork can be used to create a Pull Request to the official repo
 
-## 1. Find the file you want to edit 
+## 1. Create a `fork`
 
-In any page of the documentation site, you'll find a link (on the right sidebar) that will take you directly to the corresponding file in the repository.
+From the [official documentation repository](https://github.com/frontity/gitbook-docs/) click the **Fork** button.
 
-![sidebar-right-documentation](img/sidebar-right-documentation.png)
+![create-fork](img/fork-edit-github/create-fork.png)
 
-_You can also browse directly through [this repository](https://github.com/frontity/gitbook-docs/) until you find the file you'd like to edit_.
+After the fork process is completed you'll see the fork under your github profile
+
+![fork](img/fork-edit-github/fork.png)
+
 
 ## 2. Open the document in the online file editor
 
