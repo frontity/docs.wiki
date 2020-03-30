@@ -20,23 +20,25 @@ The documents in the `gitbook-docs` repository use [**Markdown syntax**](https:/
 
 This `gitbook-docs` repository is the "source of truth" for Frontity's documentation, so any suggested changes are managed through [Pull Requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) (to its [`master`](https://github.com/frontity/gitbook-docs/tree/master) branch).
 
-There are several workflows you can use to suggest changes. All of them finish with the creation of a Pull Request. Here you have the most important ones ordered by difficulty:
+There are several workflows you can use to suggest changes. All of them finish with the creation of a Pull Request. 
 
-#### 1. **[`Edit on Github`](Edit-on-Github)**  📝
+Here you have the most important ones ordered by difficulty:
+
+#### • **[`Edit on Github`](Edit-on-Github)**  📝
 
 This workflow is recommended for minor changes in just one file and for those who doesn't have experience with git or github
 With this workflow you can edit documentation directly online in your browser.
 
 Learn more about this workflow [here](Edit-on-Github).
 
-#### 2. **[`Fork & Edit on Github`](Fork-&-Edit-on-Github)** 📝📝
+#### • **[`Fork & Edit on Github`](Fork-&-Edit-on-Github)** 📝📝
 
 This workflow is recommended for changes in several files and for those who have some experience with git or github
 With this workflow you can also edit documentation directly online in your browser.
 
 Learn more about this workflow [here](Fork-&-Edit-on-Github).
 
-#### 3. **[`Fork, Local Edit & Push`](Fork-&-Local-Edit-&-Push)**  📝📝📝
+#### • **[`Fork, Local Edit & Push`](Fork-&-Local-Edit-&-Push)**  📝📝📝
 
 If you are familiar with Git, you can use the `Fork, Local Edit & Push` workflow. This, in fact, is the preferred method for all but very minor changes.
 If you've previously contributed to other projects on GitHub via pull requests, you should already be familiar with this workflow.

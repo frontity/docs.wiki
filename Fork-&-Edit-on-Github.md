@@ -1,4 +1,4 @@
-Editing a documentation file in our `gitbook-docs` repository is like [editing any other file directly on Github](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository).
+With this workflow you can Editing a documentation file in our `gitbook-docs` repository is like [editing any other file directly on Github](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository).
 
 ## 1. Find the file you want to edit 
 
