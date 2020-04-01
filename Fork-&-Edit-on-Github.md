@@ -41,7 +41,7 @@ Click **"Commit changes"**.
 
 ## 5. Create Pull Request
 
-Once you've finished editing files in your `master` branch (of your _fork_, your copy, of the official documentation) you can submit all these changes for consideration by creating a Pull Request from this `master` branch.
+Once you've finished editing files in the `master` branch (of your _fork_, your copy, of the official documentation) you can submit all these changes for consideration by creating a Pull Request from this `master` branch.
 
 To do that, go to the main page of your _fork_ repo and click `New pull request` in the button besides the `Branch: master`.
 
