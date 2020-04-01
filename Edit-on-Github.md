@@ -53,7 +53,7 @@ Here you can change the title of the pull request (`Removed unnecesary character
 
 So... click on **"Create pull request"**
 
-----
+## 🎉 Pull Request created
 
 🎉 Boom! Pull requested created. Now the ball is in our court.
 
