@@ -41,17 +41,17 @@ Click **"Commit changes"**.
 
 ## 5. Create Pull Request
 
-Once you've finished editing files in the `master` branch (of your _fork_, your copy, of the official documentation) you can submit all these changes for consideration by creating a Pull Request from this `master` branch.
+Once you've finished editing files in the `master` branch (of your _fork_, i.e. your copy of the official documentation) you can submit all these changes for consideration by creating a Pull Request from this `master` branch.
 
 To do that, go to the main page of your _fork_ repo and click `New pull request` in the button besides the `Branch: master`.
 
 ![create-pull-request](img/fork-edit-github/create-pull-request.png)
 
-This will take you to the *"Compare changes"* page where you can see all the changes that will be included in your Pull Request (to the official documentation repo).
+This will take you to the *"Compare changes"* page where you can see all the changes that will be included in your Pull Request (which will be made to the original official documentation repo).
 
 ![compare-changes](img/fork-edit-github/compare-changes.png)
 
-> Notice that here you're comparing the changes in the `master` branch of your _fork_ (`head repository: pixelovers-blog/gitbook-docs` in our example) against the current status of `master` branch of the official repo (`base repository: frontity/gitbook-docs`).
+> Notice that here you're comparing the changes in the `master` branch of your _fork_ (`head repository: pixelovers-blog/gitbook-docs` in our example) against the current status of the `master` branch of the official repo (`base repository: frontity/gitbook-docs`).
 
 Click the button **"Create pull request"** that appears besides the text _Discuss and review the changes in this comparison with others_.
 
