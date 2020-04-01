@@ -1,4 +1,4 @@
-If your are comfortable with Git & Pull Requests and want to suggest several changes to our documentation (maybe even suggesting new sections) this is the recommended way
+If your are comfortable with Pull Requests and want to propose more substantial changes to our documentation (perhaps even suggesting the addition of a new section) this is the recommended way.
 
 To create a Pull Request (you'll need a GitHub account for this) you have to:
 
@@ -12,7 +12,7 @@ We will be working in a scenario like this one:
 
 From your remote (forked) repository you'll be able to create a **[pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)** to the `master` branch of the original repository
 
-Once is created,  this pull request (**PR**) will be assessed or edited by the Frontity team, and, if appropriate, merged with the `master` branch of the official repository.
+Once it has been created this pull request (**PR**) will appear in the [`gitbook-docs`](https://github.com/frontity/gitbook-docs/pulls) repository  where it can be assessed or edited by the Frontity team, and, if appropriate, merged with the `master` branch of the official repository..
 
 The content that appears on the [documentation site](https://docs.frontity.org/) is generated from the [GitHub repository](https://github.com/frontity/gitbook-docs/), and is updated every time the [`master` branch](https://github.com/frontity/gitbook-docs/tree/master) is updated.
 
@@ -26,7 +26,7 @@ After the fork process is completed you'll see the fork under your github profil
 
 ![fork](img/fork-edit-github/fork.png)
 
-## 1. Clone your `fork` 
+## 2. Clone your `fork` 
 
 Clone your fork in your local environment so you can make changes in the files using your favourite editor. To do this you can click the Green  `Clone or download` button (in your forked repository) which will give you a URL to copy. 
 
@@ -42,7 +42,7 @@ If successful, you should see a new `gitbook-docs` folder created in your machin
 
 Go inside that folder to start working
 
-## 2. Add a remote path for the official repo
+## 3. Add a remote path for the official repo
 
 You should add a remote path to the official repository. This will allow you to pull the most recent changes from the official repository into your local repo at any time, ensuring things are kept up to date and in sync.
 
@@ -58,7 +58,7 @@ This command adds a new remote branch, with the name `base`. If you ever **want 
 git pull base master
 ```
 
-## 3. Work in a branch
+## 4. Work in a branch
 
 You can create a branch for each group of changes. This will keep things simpler for everyone and allow you to work on multiple changes at once if you like.
 
@@ -72,7 +72,7 @@ Remember to use a descriptive and meaningful name when creating your branch, thi
 
 Now you're working on a branch. From here you can start [tracking and saving](https://www.atlassian.com/git/tutorials/saving-changes) your changes with commands such as [`git add`](https://git-scm.com/docs/git-add) & [`git commit`](https://git-scm.com/docs/git-commit) 
 
-## 4. Upload your changes to a remote branch
+## 5. Upload your changes to a remote branch
 
 These changes you now have in your local branch, can be uploaded to a remote version of this branch (same branch but in your remote forked repo in github) by doing;
 
@@ -90,7 +90,7 @@ Your new branch should now appear on your remote repository. It can be viewed by
 
 On this page you will see all branches created in this remote repo
 
-## 5. Create a Pull Request
+## 6. Create a Pull Request
 
 In the branches page you'l see a `New pull request` button besides your branch.
 By clicking this button you'll begin the process of submitting your changes for review.
