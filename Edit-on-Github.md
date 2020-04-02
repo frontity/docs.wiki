@@ -55,7 +55,7 @@ So... click on **"Create pull request"**
 
 ## 🎉 Pull Request created
 
-🎉 Boom! Pull Request created. Now the ball is in our court.
+Boom! Pull Request created. Now the ball is in our court.
 
 ![pull-request](img/edit-github/pull-request.png)
 
