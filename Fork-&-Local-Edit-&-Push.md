@@ -92,7 +92,7 @@ On this page you will see all the branches created in this remote repo.
 
 ## 6. Create a Pull Request
 
-In the branches page you'l see a `New pull request` button next to your branch.
+In the branches page you'll see a `New pull request` button next to your branch.
 By clicking this button you'll begin the process of submitting your changes for review.
 
 ![branches-overview](img/fork-local-edit-push/branches-overview.png)
