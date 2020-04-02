@@ -51,7 +51,7 @@ This will take you to the *"Compare changes"* page where you can see all the cha
 
 ![compare-changes](img/fork-edit-github/compare-changes.png)
 
-> Notice that here you're comparing the changes in the `master` branch of your _fork_ (`head repository: pixelovers-blog/gitbook-docs` in our example) against the current status of the `master` branch of the official repo (`base repository: frontity/gitbook-docs`).
+> Notice that here you're comparing the changes in the `master` branch of your _fork_ (`head repository: <your username>/gitbook-docs` in our example) against the current status of the `master` branch of the official repo (`base repository: frontity/gitbook-docs`).
 
 Click the button **"Create pull request"** that appears besides the text _Discuss and review the changes in this comparison with others_.
 
