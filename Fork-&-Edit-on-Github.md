@@ -25,7 +25,7 @@ On the Edit file tab, make any changes you want to make to the file. (Remember t
 
 ## 4. Commit your changes
 
-For changes in each file to be submitted you have to commit your changes. Every commit should have a message describing your changes (`Removed unnecesary asterisks` in our example). 
+For changes in each file to be submitted, you have to commit your changes. Every commit should have a message describing your changes (`Removed unnecesary asterisks` in our example). 
 
 In order to simplify things you can use the `master` branch of your _fork_ to commit your changes (but you could use another *branch* if you wish).
 
@@ -36,7 +36,7 @@ Click **"Commit changes"**.
 
 > You can repeat this operation for any other file in the documentation. Remember to _commit_ your changes to the same branch (`master` in our example).
 
-> Once you've finished editing files (with your suggestions) you can create a Pull Request for all the changes in the various files.
+> Once you've finished editing files (with your suggestions) you can create a Pull Request for all the changes you've committed.
 
 
 ## 5. Create Pull Request
