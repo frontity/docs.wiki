@@ -62,7 +62,7 @@ git pull base master
 
 Ideally you should create a branch for each group of changes that you wish to make. This will keep things simpler for everyone and allow you to work on multiple changes at once if you like.
 
-You can create a branch by with this command:
+You can create a branch with this command:
 
 ```
 git checkout -b <your branch name>
