@@ -1,5 +1,3 @@
-# Contributing to the Frontity Documentation
-
 Any member of the community is welcome to suggest changes to Frontity's official documentation at any time. Frontity's documentation can be found at https://docs.frontity.org/. Any and all help is very much appreciated!
 
 The following describes how to contribute to the Frontity documentation.
