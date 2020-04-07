@@ -2,7 +2,7 @@ Any member of the community is welcome to suggest changes to Frontity's official
 
 The following describes how to contribute to the Frontity documentation.
 
-If you're stuck at any point, **don't hesitate to use our [Community Forum](https://community.frontity.org/c/docs-and-tutorials)** to ask for help or make your suggestions.
+If you get stuck at any point, **don't hesitate to use our [Community Forum](https://community.frontity.org/c/docs-and-tutorials)** to ask for help or make your suggestions.
 
 
 ## What Does this Document Contain?
