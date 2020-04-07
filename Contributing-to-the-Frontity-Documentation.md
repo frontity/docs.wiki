@@ -48,7 +48,7 @@ These markdown documents are [used by gitbook](#platform) to generate the final 
 
 ## Reporting Issues
 
-If you have found a bug or a spelling mistake, or if you consider that information is missing or that improvements can be made, or if you find anything related to the Frontity documentation that you feel is an issue that should be reported, you can:
+If you find a bug or a spelling mistake, that helpful information is missing, or anything related to the Frontity documentation that you feel is an issue which should be reported, you can:
 
 - directly create a Pull Request with your suggested changes using one of the [Contributions Worflows](#contributions-workfows) as explained below
 - use our [Community Forum](https://community.frontity.org/c/docs-and-tutorials) to tell us about it
