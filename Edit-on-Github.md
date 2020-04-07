@@ -25,7 +25,7 @@ On the Edit file tab, make any changes you want to make to the file.
 
 ## 4. Propose File Change
 
-At the bottom of the page, type a short, meaningful commit message that describes the change, or changes, that you made to the file (For example → `Removed unnecesary characters`).
+At the bottom of the page, type a short, meaningful commit message that describes the change, or changes, that you made to the file (For example → `Removed unnecessary characters`).
 
 ![propose-file-change](img/edit-github/propose-file-change-2.png)
 
@@ -49,7 +49,7 @@ You'll get this other view
 
 ![create-pull-request-detail](img/edit-github/create-pull-request-detail.png)
 
-Here you can change the title of the pull request (`Removed unnecesary characters` in our example) and add any comments regarding your changes, but usually you can just click the _Create pull request_ button.
+Here you can change the title of the pull request (`Removed unnecessary characters` in our example) and add any comments regarding your changes, but usually you can just click the _Create pull request_ button.
 
 So... click on **"Create pull request"**
 
