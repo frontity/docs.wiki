@@ -2,10 +2,9 @@ To increase the quality of Frontity's documentation the repository includes [tex
 
 > You will have to install the dependencies of the repo by doing `npm i` so this tool can work properly
 
-Most of the rules used by textlink will generate just a warning (⚠️) but a few of them will generate an error (⛔️). No errors are allowed in the commits so they should be fixed to be able to complete the commit
+Most of the rules used by textlint will generate just a warning (⚠️) but a few of them will generate an error (⛔️). No errors are allowed in the commits so they should be fixed to be able to complete the commit
 
-> Most of these errors detected can be fixed by doing `npx textlink --fix <pattern-files>`
-
+> Most of these errors detected can be fixed by doing `npx textlint --fix [file]`
 
 The rules used to generate the reports are the ones specified [under the `textlint` property in the `package.json`](https://github.com/frontity/gitbook-docs/blob/master/package.json). For now they are:
 
@@ -20,6 +19,8 @@ The rules used to generate the reports are the ones specified [under the `textli
 - ⚠️ [`textlint-rule-spelling`](https://github.com/ta2gch/textlint-rule-spelling): Check spellings with much more language dictionaries.
 - ⛔️ [`textlint-rule-terminology`](https://github.com/sapegin/textlint-rule-terminology):  Check and fix correct terms spelling. Check the [default terminology](https://github.com/sapegin/textlint-rule-terminology/blob/master/terms.json).
 - ⚠️ [`textlint-rule-write-good`](https://github.com/nodaguti/textlint-rule-write-good): Proofreading with [btford/write-good](https://github.com/btford/write-good). "write good" is a "naive linter for English prose for developers who can't write good and wanna learn to do other stuff good too."
+
+> We can also manually launch the report over some the files we want by doing `npx textlint [file]`
 
 ### Example
 
