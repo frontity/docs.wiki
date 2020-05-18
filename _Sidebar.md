@@ -3,4 +3,5 @@
   - [Edit on Github](Edit-on-Github)
   - [Fork & Edit on Github](Fork-&-Edit-on-Github)
   - [Fork, Local Edit & Push](Fork-&-Local-Edit-&-Push)
+- [**TextLint**](Texlint)
   

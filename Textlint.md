@@ -1,5 +1,7 @@
 To increase the quality of Frontity's documentation the repository includes [textlint](https://textlint.github.io/), a tool that will generate a report over the texts added or modified to the repo
 
+> You will have to install the dependencies of the repo by doing `npm i` so this tool can work properly
+
 Most of the rules used by textlink will generate just a warning (⚠️) but a few of them will generate an error (⛔️). No errors are allowed in the commits so they should be fixed to be able to complete the commit
 
 > Most of these errors detected can be fixed by doing `npx textlink --fix <pattern-files>`
