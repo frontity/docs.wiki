@@ -72,7 +72,7 @@ Remember to use a descriptive and meaningful name when creating your branch, thi
 
 Now you're working on a branch. From here you can start [tracking and saving](https://www.atlassian.com/git/tutorials/saving-changes) your changes with commands such as [`git add`](https://git-scm.com/docs/git-add) and [`git commit`](https://git-scm.com/docs/git-commit).
 
-> To increase the quality of Frontity's documentation [this repo includes ***textlint***](Texlint), a tool that will generate a report over each commit. 
+> To increase the quality of Frontity's documentation [this repo includes ***textlint***](Textlint), a tool that will generate a report over each commit. 
 
 
 ## 5. Upload your changes to a remote branch

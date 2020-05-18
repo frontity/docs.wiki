@@ -6,6 +6,7 @@ Most of the rules used by textlink will generate just a warning (⚠️) but a f
 
 > Most of these errors detected can be fixed by doing `npx textlink --fix <pattern-files>`
 
+## Rules 
 
 The rules used to generate the reports are the ones specified [under the `textlint` property in the `package.json`](https://github.com/frontity/gitbook-docs/blob/master/package.json). For now they are:
 
@@ -20,6 +21,8 @@ The rules used to generate the reports are the ones specified [under the `textli
 - ⚠️ [`textlint-rule-spelling`](https://github.com/ta2gch/textlint-rule-spelling): Check spellings with much more language dictionaries.
 - ⛔️ [`textlint-rule-terminology`](https://github.com/sapegin/textlint-rule-terminology):  Check and fix correct terms spelling. Check the [default terminology](https://github.com/sapegin/textlint-rule-terminology/blob/master/terms.json).
 - ⚠️ [`textlint-rule-write-good`](https://github.com/nodaguti/textlint-rule-write-good): Proofreading with [btford/write-good](https://github.com/btford/write-good). "write good" is a "naive linter for English prose for developers who can't write good and wanna learn to do other stuff good too."
+
+> We can also manually launch the report over some the files we want by doing `npx textlint [file]`
 
 ### Example
 
@@ -69,4 +72,19 @@ Try to run: $ textlint --fix [file]
 
 [frontity-cli 78ea438] files cli
  7 files changed, 8 insertions(+), 8 deletions(-)
+```
+
+### Disabling Rules 
+
+Textlint can be [disabled in a file by using the comments](https://github.com/textlint/textlint-filter-rule-comments) `<!-- textlint-disable -->` and `<!-- textlint-disable -->`. 
+With these comments you can disable rules (all of them or specific ones) in a file or in a piece of text
+
+```md
+...
+* [⚙ Frontity Packages](api-reference-1/README.md)
+  <!-- textlint-disable terminology -->
+  * [frontity](api-reference-1/frontity.md)
+  <!-- textlint-enable terminology -->
+  * [@frontity/tiny-router](api-reference-1/router.md)
+  ...
 ```
