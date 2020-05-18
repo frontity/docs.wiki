@@ -1,4 +1,4 @@
-- [Home](https://github.com/frontity/gitbook-docs/blob/master/README.md)
+- [Home](Home)
 - [**How to Contribute to Official Documentation**](https://github.com/frontity/gitbook-docs/blob/master/CONTRIBUTING.md)
   - [Edit on Github](Edit-on-Github)
   - [Fork & Edit on Github](Fork-&-Edit-on-Github)
