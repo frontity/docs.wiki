@@ -28,7 +28,7 @@ The rules used to generate the reports are the ones specified [under the `textli
 
 This commit generates several warnings that we can take into account (or not) to improve the quality of the text we add, but these warnings doesn't block the commit (the commit is completed)
 
-At the end of the _report_ the tool informs us that some of the warnings detected can be automatically fixed by using `textlint --fix [file]`
+At the end of the _report_ the tool informs us that some of the warnings detected can be automatically fixed by using `npx textlint --fix [file]`
 
 ```bash
 > git commit -m "files cli"
