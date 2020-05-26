@@ -8,8 +8,8 @@ For every new feature, bug fixing or code update that requires a change in the d
 - When the *code PR* is opened, members of DevRel team should be added as reviewers
 - DevRel team will be in charge of opening the proper *docs PR* in the [documentation repository](https://github.com/frontity/gitbook-docs) (and all extra tasks or actions required)
 - The developer in charge of the *code PR* will be added as reviewer of the *docs PR*
-- Once the *docs PR* is created, DevRel team will add a link to it in the *code PR* and mark the documentation checkbox as checked
 - The approval of the developer in charge of the *code PR* will be required to merge the *docs PR*
+- Once the *docs PR* is created, DevRel team will add a link to it in the *code PR* and mark the documentation checkbox as checked
 
 ![](./img/task-docs-required.png)
 
