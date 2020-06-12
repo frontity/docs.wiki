@@ -5,7 +5,7 @@ Frontity keeps the docs updated with the [latest features released](https://gith
 For every new feature, bug fixing or code update that requires a change in the docs, this is the workflow to follow on both the code repository (**code PR**) and the docs repostitory (**docs PR**):
 
 
-- When the *code PR* is opened, members of DevRel team should be added as reviewers
+- When the *code PR* is opened, one member of DevRel team (the one who is the supporter for the week) should be assigned to the PR (as **assignee**, not as reviewer)
 - DevRel team will be in charge of opening the proper *docs PR* in the [documentation repository](https://github.com/frontity/gitbook-docs) (and all extra tasks or actions required)
 - The developer in charge of the *code PR* will be added as reviewer of the *docs PR*
 - The approval of the developer in charge of the *code PR* will be required to merge the *docs PR*
@@ -13,7 +13,7 @@ For every new feature, bug fixing or code update that requires a change in the d
 
 ![](./img/task-docs-required.png)
 
-- With this link (*docs PR*), DevRel can approve the *code PR*
+- With this link (*docs PR*), DevRel can unassign themselves from the *code PR*
 
 
 ### Documentation changes before code releases 
