@@ -1,6 +1,6 @@
 Frontity keeps the docs updated with the [latest features released](https://github.com/frontity/frontity/releases) in the source code. 
 
-> This is the community discussion regarging this topic: [**Code <-> Documentation workflow**](https://community.frontity.org/t/code-documentation-workflow/1633)
+> This is the community discussion regarding this topic: [**Code <-> Documentation workflow**](https://community.frontity.org/t/code-documentation-workflow/1633)
 
 For every new feature, bug fixing or code update that requires a change in the docs, this is the workflow to follow on both the code repository (**code PR**) and the docs repostitory (**docs PR**):
 
