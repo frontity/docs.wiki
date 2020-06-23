@@ -18,9 +18,7 @@ For every new feature, bug fixing or code update that requires a change in the d
 
 ### Documentation changes before code releases 
 
-These *docs PR*  associated to *code PR* cannot be merged until the release of the code is done.
-
-These specific *docs PR* should be done against a specific branch (named **`code`**) whose only purpose is to store code changes
-
-- Once the PR has been approved the *docs PR* can be merged (from `XXX-branch` into *`code`*) 
-- Once the code release is done, `code` branch can be manually merged (from `code` into *`master`*) 
+- These *docs PR*  associated with *code PR* cannot be merged until the release of the code is done.
+- These specific *docs PR* should be done against a specific branch (named **`code`**) whose only purpose is to store code changes
+- Once the PR has been approved the *docs PR* can be merged (from `XXX-branch` into *`code`*) **when the code PR has also been merged into `dev`**
+- After every code release, `code` branch can be manually merged (from `code` into *`master`*) 
