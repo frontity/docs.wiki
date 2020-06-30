@@ -9,7 +9,7 @@ For every new feature, bug fixing or code update that requires a change in the d
   - Related community forum posts or feature discussions links
   - Any other info that can help in the documentation task
   - Labels
-    - `priority: 2 high` → This should be the default priority but the developer can assign another one from the ones available. The DevRel team will take this priority into account but will decide the final priorities)
+    - `priority: 2 high` → This should be the default priority but the developer can assign another one from the ones available. The DevRel team will take this priority into account but will decide the final priority for the task
     - `code-release` → This label will help the DevRel team to discriminate those issues generated from a code PR
     - any other label that can help to understand better the scope of the issue (max 2 more labels). Example: `packages`, `core`
 
