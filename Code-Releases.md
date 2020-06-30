@@ -17,7 +17,7 @@ For every new feature, bug fixing or code update that requires a change in the d
 
 ![](./img/task-docs-required.png)
 
-Every time an issue is created, a quick notification to the DevRel team (via quick message in the #documentation channel) would be appreciated
+Every time an issue is created, a quick notification to the DevRel team (via quick message in the #documentation channel) would be appreciated  
 The DevRel will review these tasks, prioritize them, and work on some of them on every sprint.
 
 
